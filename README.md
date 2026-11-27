@@ -13,8 +13,8 @@ Autonomous agents that interact with the world effectively, complete long-horizo
 
 ## 📄 Selected Research
 
-- **[Hybrid Computer Use](https://arxiv.org/abs/2610.41432)** *(First Author)* — A unified programmatic (code/CLI), semantic (AX), and visual (GUI) interface for general agents. [[Project]](https://microsoft.github.io/Hybrid-Computer-Use/) [[Code]](https://github.com/microsoft/Hybrid-Computer-Use)
-- **[Mage-VL-Cowork](https://arxiv.org/abs/2610.40747)** *(Co-First Author)* — A 4B hybrid computer-use agent reaching 66.0% on OSWorld-Verified under a 50-step budget. [[Project]](https://microsoft.github.io/Mage/cowork/) [[Code]](https://github.com/microsoft/Mage/tree/main/mage_vl_cowork) [[Model]](https://huggingface.co/microsoft/Mage-VL-Cowork)
+- **[Hybrid Computer Use](https://arxiv.org/abs/2610.41432)** — A unified programmatic (code/CLI), semantic (AX), and visual (GUI) interface for general agents. [[Project]](https://microsoft.github.io/Hybrid-Computer-Use/) [[Code]](https://github.com/microsoft/Hybrid-Computer-Use)
+- **[Mage-VL-Cowork](https://arxiv.org/abs/2610.40747)** — A 4B hybrid computer-use agent reaching 66.0% on OSWorld-Verified under a 50-step budget. [[Project]](https://microsoft.github.io/Mage/cowork/) [[Code]](https://github.com/microsoft/Mage/tree/main/mage_vl_cowork) [[Model]](https://huggingface.co/microsoft/Mage-VL-Cowork)
 
 Full list on [Publications](https://hqhq1025.github.io/publications/).
 
