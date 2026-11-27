@@ -2,8 +2,8 @@
 
 From using AI to advancing AI.
 
-🎓 <a href="https://www.bupt.edu.cn/"><img src="./assets/logos/bupt.png" height="15" alt="BUPT" />&nbsp;BUPT</a> undergraduate · Research Intern at <a href="https://hunyuan.tencent.com/"><img src="./assets/logos/tencent-hunyuan.png" height="15" alt="Tencent Hunyuan" />&nbsp;Tencent Hunyuan</a> (previously @ <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"><img src="./assets/logos/microsoft.svg" height="14" alt="MSRA" />&nbsp;MSRA</a>, <a href="https://keg.cs.tsinghua.edu.cn/"><img src="./assets/logos/thu-keg.png" height="15" alt="THUKEG" />&nbsp;THUKEG</a>)<br>
-🌐 Core Maintainer of <a href="https://agent-hub-community.github.io/"><img src="./assets/logos/agenthub-icon.webp" height="15" alt="Agent Hub" />&nbsp;Agent Hub</a> · Open-source contributor
+🎓 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/bupt-dark.webp" /><img src="./assets/logos/bupt.webp" height="15" alt="BUPT" /></picture> [BUPT](https://www.bupt.edu.cn/) undergraduate · Research Intern at <img src="./assets/logos/tencent-hunyuan.webp" height="15" alt="Tencent Hunyuan" /> [Tencent Hunyuan](https://hunyuan.tencent.com/) (previously @ <img src="./assets/logos/microsoft.svg" height="14" alt="MSRA" /> [MSRA](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/), <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/thu-keg-dark.webp" /><img src="./assets/logos/thu-keg.webp" height="15" alt="THUKEG" /></picture> [THUKEG](https://keg.cs.tsinghua.edu.cn/))<br>
+🌐 Core Maintainer of <img src="./assets/logos/agenthub-icon.webp" height="15" alt="Agent Hub" /> [Agent Hub](https://agent-hub-community.github.io/) · Open-source contributor
 
 ## 🔬 Research Interests
 
