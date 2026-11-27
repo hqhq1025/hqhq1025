@@ -2,27 +2,31 @@
 
 From using AI to advancing AI.
 
-🎓 BUPT undergraduate · Research intern at Microsoft Research Asia<br>
-🌱 ASF Committer · Apache Maka (Incubating) PPMC member
+🎓 BUPT undergraduate · Research Intern at [Tencent Hunyuan](https://hunyuan.tencent.com/) (previously @ [MSRA](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/), [THUKEG](https://keg.cs.tsinghua.edu.cn/))<br>
+🌐 Core Maintainer of [Agent Hub](https://agent-hub-community.github.io/) · Open-source contributor
 
-## 🔬 What I'm Exploring
+## 🔬 Research Interests
 
-Autonomous agents that use computers, carry out long-horizon tasks, and improve through experience.
+Autonomous agents that use computers effectively, complete long-horizon tasks, and improve through experience.
 
-Computer Use · Long-Horizon Agents · Self-Improving Agents
+`AI4AI` · `General Agents` · `Computer Use Agents`
 
-## 🛠️ What I'm Building
+## 📄 Selected Research
 
-I build open-source tools to make agent capabilities useful beyond programming.
+- **[Hybrid Computer Use](https://arxiv.org/abs/2610.41432)** *(First Author)* — A unified programmatic (code/CLI), semantic (AX), and visual (GUI) interface for general agents. [[Project]](https://microsoft.github.io/Hybrid-Computer-Use/) [[Code]](https://github.com/microsoft/Hybrid-Computer-Use)
+- **[Mage-VL-Cowork](https://arxiv.org/abs/2610.40747)** *(Co-First Author)* — A 4B hybrid computer-use agent reaching 66.0% on OSWorld-Verified under a 50-step budget. [[Project]](https://microsoft.github.io/Mage/cowork/) [[Code]](https://github.com/microsoft/Mage/tree/main/mage_vl_cowork) [[Model]](https://huggingface.co/microsoft/Mage-VL-Cowork)
 
-- [Apache Maka](https://github.com/apache/maka) [![Apache Maka stars](https://img.shields.io/github/stars/apache/maka?style=social)](https://github.com/apache/maka): automation and computer use for real-world tasks.
-- [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) [![Open Cowork stars](https://img.shields.io/github/stars/OpenCoworkAI/open-cowork?style=social)](https://github.com/OpenCoworkAI/open-cowork) & [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) [![Open CoDesign stars](https://img.shields.io/github/stars/OpenCoworkAI/open-codesign?style=social)](https://github.com/OpenCoworkAI/open-codesign): accessible work agents and design workflows.
-- [Skill Optimizer](https://github.com/hqhq1025/skill-optimizer) [![Skill Optimizer stars](https://img.shields.io/github/stars/hqhq1025/skill-optimizer?style=social)](https://github.com/hqhq1025/skill-optimizer): learning from real sessions to improve reusable skills.
+Full list on [Publications](https://hqhq1025.github.io/publications/).
 
-Building these systems shapes the research questions I ask.
+## 🛠️ Community & Open Source
+
+- **[Agent Hub](https://agent-hub-community.github.io/)** *(Core Maintainer)* — An LLM agent research community with [daily/weekly digests](https://agent-hub-community.github.io/newspaper/), shared library, and agent-native feeds.
+- **[Open CoDesign](https://github.com/OpenCoworkAI/open-codesign)** [![Open CoDesign stars](https://img.shields.io/github/stars/OpenCoworkAI/open-codesign?style=social)](https://github.com/OpenCoworkAI/open-codesign) *(Project Lead)* & **[Open Cowork](https://github.com/OpenCoworkAI/open-cowork)** [![Open Cowork stars](https://img.shields.io/github/stars/OpenCoworkAI/open-cowork?style=social)](https://github.com/OpenCoworkAI/open-cowork) — Open-source agentic design & work agent apps.
+- **[Apache Maka (Incubating)](https://github.com/apache/maka)** [![Apache Maka stars](https://img.shields.io/github/stars/apache/maka?style=social)](https://github.com/apache/maka) — Local-first agent workspace (automated tasks & Computer Use).
+- **[Skill Optimizer](https://github.com/hqhq1025/skill-optimizer)** [![Skill Optimizer stars](https://img.shields.io/github/stars/hqhq1025/skill-optimizer?style=social)](https://github.com/hqhq1025/skill-optimizer) — Diagnosing and optimizing `SKILL.md` from real agent sessions.
 
 ## 📫 Let's Connect
 
-[Website](https://hqhq1025.github.io/) · [Research Notes](https://hqhq1025.github.io/blog/the-kind-of-agent-i-want-to-build/) · [Email](mailto:haoqingeric@bupt.edu.cn) · [WeChat](https://github.com/hqhq1025/hqhq1025/blob/main/assets/wechat-qr.jpg)
+[Website](https://hqhq1025.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=-u18AbEAAAAJ) · [X](https://x.com/haoqingeric) · [Book a Chat](https://cal.com/haoqing/chat) · [Email](mailto:haoqingeric@bupt.edu.cn) · [WeChat](https://github.com/hqhq1025/hqhq1025/blob/main/assets/wechat-qr.jpg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=hqhq1025&label=Profile%20views&color=0e75b6&style=flat)
