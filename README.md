@@ -7,7 +7,7 @@ From using AI to advancing AI.
 
 ## 🔬 Research Interests
 
-Autonomous agents that use computers effectively, complete long-horizon tasks, and improve through experience.
+Autonomous agents that interact with the world effectively, complete long-horizon tasks, and improve through experience.
 
 `AI4AI` · `General Agents` · `Computer Use Agents`
 
